@@ -1,13 +1,10 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stratosmedia-eu/.github/main/profile/stratos-color-dark.svg">
-    <img src="https://raw.githubusercontent.com/stratosmedia-eu/.github/main/profile/stratos-color-light.svg" alt="Stratos" width="420">
-  </picture>
+  <img src="https://raw.githubusercontent.com/stratosmedia-eu/.github/main/profile/stratos-banner.png" alt="Stratos Media Platform: Player, Server, Manager, Worker, Relay, Media Engine" width="900">
 </p>
 
-<p align="center"><b>Your media world.</b></p>
+<p align="center"><b>Stratos. Your media world.</b></p>
 
-Stratos is a **self-hosted media server and a family of players** for six kinds of media in one place:
+Stratos is a **self-hosted media server and a family of apps** for six kinds of media in one place:
 films and TV, music, audiobooks, podcasts, ebooks and comics. It is built as a modern alternative to
 Jellyfin and Plex that keeps what people like about them and fixes what annoys them.
 
@@ -21,40 +18,44 @@ contacts only the outside services its admin switches on.
 
 ## What we are building
 
-| Part | What it is |
-|------|-----------|
-| **Stratos Media Server** | Headless server: scanning, metadata, transcoding, streaming, accounts and profiles, a documented REST API. .NET, SQLite or PostgreSQL. Also speaks enough of the Jellyfin API that existing Jellyfin apps can use it. |
-| **Stratos Media Player** | The player for Android TV and Google TV, Fire TV, phones, tablets and desktop. |
-| **Stratos TV for Samsung and LG** | A lightweight player for Samsung Tizen and LG webOS TVs. |
-| **Stratos Server Manager** | The admin app for setup, libraries and accounts, which also plays your media like the player. On desktop, Android, Android TV and in the browser. |
-| **Stratos Media Relay Server** | An optional, federated relay that helps apps reach a home server from outside, without carrying the media itself. Anyone can run one. |
+| | Part | What it is |
+|---|------|-----------|
+| <img src="https://raw.githubusercontent.com/stratosmedia-eu/.github/main/profile/icon-server.png" width="48" alt=""> | **Stratos Media Server** | Headless server: scanning, metadata, transcoding, streaming, accounts and profiles, a documented REST API. .NET, SQLite or PostgreSQL. Also speaks enough of the Jellyfin API that existing Jellyfin apps can use it. |
+| <img src="https://raw.githubusercontent.com/stratosmedia-eu/.github/main/profile/icon-player.png" width="48" alt=""> | **Stratos Player** | The app for Android TV and Google TV, Fire TV, phones, tablets, desktop and the browser. Light: nothing in it manages a server. |
+| <img src="https://raw.githubusercontent.com/stratosmedia-eu/.github/main/profile/icon-manager.png" width="48" alt=""> | **Stratos Server Manager** | The same app with server administration added: setup, libraries, accounts. For whoever runs the server. |
+| <img src="https://raw.githubusercontent.com/stratosmedia-eu/.github/main/profile/icon-tv.png" width="48" alt=""> | **Stratos for Samsung and LG** | The player for Samsung Tizen and LG webOS TVs. |
+| <img src="https://raw.githubusercontent.com/stratosmedia-eu/.github/main/profile/icon-relay.png" width="48" alt=""> | **Stratos Media Relay Server** | An optional, federated relay that helps apps reach a home server from outside, without carrying the media itself. Anyone can run one. |
+| <img src="https://raw.githubusercontent.com/stratosmedia-eu/.github/main/profile/icon-engine.png" width="48" alt=""> | **Stratos Media Engine** | The media processing library behind the server. |
 
 ## Repositories
 
-- **Stratos**: the server, the apps and the plan, in one repository. It is private while the
-  foundations are built and **opens to everyone at the pre-release**.
-- **stratos-media-engine**: Stratos Media Engine, the media processing library behind the server
-  (LGPL-2.1-or-later). Also private for now.
+| Repository | Contents | Licence |
+|---|---|---|
+| **stratos-server** | Stratos Media Server, its built-in plugins, the SDK and the plugin interfaces | AGPL-3.0 (SDK and plugin interfaces MIT) |
+| **stratos-client** | Stratos Player and Stratos Server Manager: one Flutter code base, two builds | GPL-3.0 |
+| **stratos-tv** | Stratos for Samsung Tizen and LG webOS | MPL-2.0 |
+| **stratos-relay** | Stratos Media Relay Server | AGPL-3.0 |
+| **stratos-media-engine** | Stratos Media Engine | LGPL-2.1-or-later |
+
+They are private while the foundations are built and **open to everyone at the pre-release**.
 
 ## Where we are
 
 1. **Foundations: done.** Server identity, accounts, the database layer and the plugin host.
-2. **Home use: in progress, first alpha close.** Scanning, metadata, playback and progress work with
-   existing Jellyfin apps; our own player runs on Android TV, where you sign in by approving a code on
-   your phone, and the Samsung TV player shows your libraries. The first tagged alpha (0.1) follows
-   once it has been used at home.
-3. **Household:** profiles, resume and Continue Watching everywhere, NAS installs, a desktop player, and
-   an API preview for client developers.
-4. **Pre-release, repository opens:** hardware transcoding, music, network-share libraries, LG webOS
+2. **Home use: in progress.** Scanning, metadata, playback and progress work with existing Jellyfin
+   apps, and our own apps run on Android TV, phones, desktop and Samsung TVs.
+3. **Household:** profiles, resume and Continue Watching everywhere, NAS installs, and an API preview
+   for client developers.
+4. **Pre-release, repositories open:** hardware transcoding, music, network-share libraries, LG webOS
    and remote access.
 5. **Version 1:** films, TV and music done well, Watch Together, and a store for plugins and skins.
    Audiobooks, podcasts, ebooks and comics follow after it.
 
 ## Open source
 
-The server is **AGPL-3.0**, the apps **GPL-3.0**, and the SDK and plugin interfaces **MIT**, so anyone
-can build on them. Contributions will be welcome once the repository opens, from people and from their
-AI assistants alike, through pull requests with a DCO sign-off.
+The server and relay are **AGPL-3.0**, the apps **GPL-3.0** (the TV app **MPL-2.0**), and the SDK and
+plugin interfaces **MIT**, so anyone can build on them. Outside contributions are not open yet; this
+page will say when they are.
 
 ---
 
