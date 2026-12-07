@@ -31,13 +31,13 @@ contacts only the outside services its admin switches on.
 
 | Repository | Contents | Licence |
 |---|---|---|
-| **stratos-server** | Stratos Media Server, its built-in plugins, the SDK and the plugin interfaces | AGPL-3.0 (SDK and plugin interfaces MIT) |
-| **stratos-client** | Stratos Player and Stratos Server Manager: one Flutter code base, two builds | GPL-3.0 |
-| **stratos-tv** | Stratos for Samsung Tizen and LG webOS | MPL-2.0 |
-| **stratos-relay** | Stratos Media Relay Server | AGPL-3.0 |
+| [**stratos-server**](https://github.com/stratosmedia-eu/stratos-server) | Stratos Media Server, its built-in plugins, the SDK and the plugin interfaces | AGPL-3.0 (SDK and plugin interfaces MIT) |
+| [**stratos-client**](https://github.com/stratosmedia-eu/stratos-client) | Stratos Player and Stratos Server Manager: one Flutter code base, two builds | GPL-3.0 |
+| [**stratos-tv**](https://github.com/stratosmedia-eu/stratos-tv) | Stratos for Samsung Tizen and LG webOS | MPL-2.0 |
+| [**stratos-relay**](https://github.com/stratosmedia-eu/stratos-relay) | Stratos Media Relay Server | AGPL-3.0 |
 | **stratos-media-engine** | Stratos Media Engine | LGPL-2.1-or-later |
 
-They are private while the foundations are built and **open to everyone at the pre-release**.
+The four product repositories are **open source and public**; the media engine follows later. Stratos is in early development, and outside contributions are not open yet.
 
 ## Where we are
 
